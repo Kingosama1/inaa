@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "إناء",
+    "slug": "tare-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/inaa-icon.png",
+    "scheme": "tareapp",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "icon": "./assets/expo.icon"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0B0F14",
+        "foregroundImage": "./assets/images/inaa-icon.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.inaa"
+    },
+    "web": {
+      "output": "server",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#0B0F14",
+          "image": "./assets/images/inaa-icon.png",
+          "imageWidth": 160
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "db64c79e-a5e5-4b87-914d-9fa75783a70c"
+      }
+    }
+  }
+}
